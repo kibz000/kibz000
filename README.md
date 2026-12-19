@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @kibz000
-- 👀 I’m interested in web development and design
+- 👀 I’m interested in web development and design; working software engineer and embedded systems and firmware analyst
 - 🌱 I’m currently learning ......
 - 💞️ I’m looking to collaborate on my interests above
 - 📫 How to reach me ...
